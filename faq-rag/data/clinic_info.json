@@ -1,0 +1,26 @@
+[
+  {
+    "question": "Where is the clinic located?",
+    "answer": "The clinic is located at 123 Main Street, Springfield, near the central bus station."
+  },
+  {
+    "question": "What are your clinic hours?",
+    "answer": "We are open Monday to Friday from 8:00 AM to 6:00 PM, and on Saturdays from 9:00 AM to 1:00 PM. We are closed on Sundays and public holidays."
+  },
+  {
+    "question": "What about parking?",
+    "answer": "Free parking is available in the lot behind the clinic. Additional paid street parking is available on Main Street."
+  },
+  {
+    "question": "Which insurance providers do you accept?",
+    "answer": "We accept most major insurance providers including Blue Cross Blue Shield, Aetna, Cigna, UnitedHealthcare, and Medicare. Please contact us if your provider is not listed."
+  },
+  {
+    "question": "What should I bring for my first visit?",
+    "answer": "Please bring a valid photo ID, your insurance card, a list of current medications, and any relevant medical records or test results."
+  },
+  {
+    "question": "What is your cancellation policy?",
+    "answer": "We request that you notify us at least 24 hours in advance if you need to cancel or reschedule your appointment. Late cancellations or no-shows may be subject to a fee."
+  }
+]

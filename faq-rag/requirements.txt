@@ -1,0 +1,7 @@
+fastapi
+uvicorn[standard]
+python-dotenv
+groq
+chromadb
+sentence-transformers
+pydantic>=2.0.0
